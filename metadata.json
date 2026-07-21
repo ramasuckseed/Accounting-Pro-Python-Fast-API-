@@ -1,0 +1,6 @@
+{
+  "name": "AkunTansi Pro",
+  "description": "Modern & clean 100% offline-first corporate accounting suite with balanced journal checking, General Ledger, official reports, and analytics ratios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
